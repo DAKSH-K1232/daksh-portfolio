@@ -1,0 +1,21 @@
+{
+  "name": "daksh-kumar-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Daksh Kumar - Full Stack Developer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Open index.html in browser'",
+    "build": "echo 'Static site - no build required'",
+    "start": "echo 'Static site - no server required'"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "full-stack",
+    "web-development"
+  ],
+  "author": "Daksh Kumar",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
